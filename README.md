@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35786708/README.md)
 # Panel Composition without Ground Truth
 
 Online material of the paper "Panel Composition without Ground Truth: Evaluating the Admission
