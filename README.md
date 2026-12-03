@@ -6,5 +6,5 @@ of Large Language Models to Human Expert Panels".
 
 | Folder | Content |
 |---|---|
-| `appendix/` | The online appendix. `appendix_clean.pdf` is the appendix as it reads now, and `appendix_marked.pdf` is the same text with the passages changed in the revision set in blue. |
+| `appendix/` | The online appendix. `appendix_clean.pdf` is the appendix as it reads now. |
 | `code_and_data/` | The stored LLM responses and the analysis code. Its `README.md` states what is needed to reproduce the results and lists the commands. |
