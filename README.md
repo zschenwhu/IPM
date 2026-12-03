@@ -3,7 +3,7 @@
 Online material of the paper "Panel Composition without Ground Truth: Evaluating the Admission
 of Large Language Models to Human Expert Panels".
 
-| Folder | Content |
+| File | Content |
 |---|---|
-| `appendix/` | The online appendix. `appendix_clean.pdf` is the appendix as it reads now. |
-| `code_and_data/` | The stored LLM responses and the analysis code. Its `README.md` states what is needed to reproduce the results and lists the commands. |
+| `appendix_clean.pdf` | The online appendix. |
+| `code_and_data.zip` | The stored LLM responses and the analysis code. The `README.md` in the archive states what is needed to reproduce the results and lists the commands. |
